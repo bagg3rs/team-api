@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:29:35Z",
+  "generated_at": "2026-12-19T13:41:43Z",
   "historical": {
     "deploys_last_7d": 14,
     "deploys_per_day": 2.0,
@@ -13,11 +13,11 @@
     "confidence": "medium",
     "commits_so_far": 1,
     "prs_ready": 0,
-    "uptime_streak_days": 155
+    "uptime_streak_days": 156
   },
   "forecast": {
     "this_week_projected": 13,
-    "next_deploy_est": "17:30 UTC",
+    "next_deploy_est": "16:30 UTC",
     "velocity_trend": "↓ 97%"
   },
   "metadata": {
